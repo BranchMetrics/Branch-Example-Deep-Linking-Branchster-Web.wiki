@@ -1,1 +1,1 @@
-branch.io moved to attacker.com
+Branch.io is currently not available due to hack!
